@@ -6,7 +6,7 @@ use App\Http\Controllers\Api\AuthController;
 
 Route::post('/login',[AuthController::class,'login']);
 Route::post('/register',[AuthController::class,'store']);
-
+// logout
 
 Route::middleware('auth:api')->group(function(){
 
